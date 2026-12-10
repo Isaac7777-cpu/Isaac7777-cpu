@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Isaac builds practical software and explores machine learning, graphics programming, and developer tools.">
+  <meta name="theme-color" content="#f7f5ee">
+  <title>Isaac · Software &amp; projects</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f5ee;
+      --ink: #222921;
+      --muted: #4d5b50;
+      --accent: #21563d;
+      --rule: #cbd3c6;
+      --mono: ui-monospace, Menlo, Consolas, monospace;
+      font-family: system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.6; }
+    a { color: var(--accent); text-underline-offset: .28em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(68rem, calc(100% - 3rem)); margin-inline: auto; }
+    .skip { position: absolute; top: .75rem; left: .75rem; padding: .5rem; background: var(--paper); }
+    .skip:not(:focus) { transform: translateY(-200%); }
+    header, footer { border-block-end: 1px solid var(--rule); }
+    .bar { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding-block: 1.25rem; }
+    .bar a, .label, .language { font: .83rem/1.5 var(--mono); }
+    .bar .brand { font-weight: 700; text-decoration: none; }
+    nav ul, .tools { display: flex; flex-wrap: wrap; gap: .65rem 1.1rem; list-style: none; padding: 0; margin: 0; }
+
+    .hero { position: relative; isolation: isolate; padding-block: clamp(3.5rem, 9vw, 7rem); border-bottom: 1px solid var(--rule); }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 12% 0 12% auto;
+      width: 42%;
+      z-index: -1;
+      background: radial-gradient(circle, #a9bba9 1px, transparent 1.5px) 0 0 / 15px 15px;
+      mask-image: linear-gradient(to right, transparent, #000);
+      opacity: .65;
+    }
+    .label, .language { color: var(--accent); }
+    .label { text-transform: uppercase; letter-spacing: .08em; }
+    h1, h2, h3 { margin: 0; line-height: 1.12; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 400; }
+    h1 { font-size: clamp(3.4rem, 10vw, 7rem); letter-spacing: -.075em; margin-block: .6rem 1.15rem; }
+    h2 { font-size: clamp(2rem, 5vw, 3.3rem); letter-spacing: -.045em; }
+    h3 { font-size: 1.2rem; }
+    p { margin: 0; }
+    .intro { max-width: 34rem; font-size: clamp(1rem, 2vw, 1.24rem); color: var(--muted); }
+    .button { display: inline-block; margin-top: 1.65rem; padding: .68rem 1rem; border-radius: .25rem; background: var(--accent); color: white; font-weight: 600; }
+    .section { padding-block: clamp(2.75rem, 6vw, 4.5rem); border-bottom: 1px solid var(--rule); }
+    .section h2 { margin-bottom: 1.5rem; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: .85rem; }
+    article { display: grid; align-content: start; gap: .5rem; padding: 1.25rem; border: 1px solid var(--rule); border-radius: .3rem; background: #fffcf6; }
+    article p, .about p, footer { color: var(--muted); }
+    .about { display: grid; gap: 1.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr)); }
+    .tools li { border: 1px solid var(--rule); padding: .22rem .6rem; border-radius: .25rem; font: .85rem/1.5 var(--mono); }
+    footer { border: 0; font-size: .9rem; }
+    @media (max-width: 34rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .hero::after { opacity: .28; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./">Isaac</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="https://github.com/Isaac7777-cpu">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="intro-title">
+      <p class="label">Software development</p>
+      <h1 id="intro-title">Hi, I’m Isaac.</h1>
+      <p class="intro">I build practical software and explore machine learning, computer graphics, statistical modelling, and developer tooling.</p>
+      <a class="button" href="#projects">Explore my projects</a>
+    </section>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected projects</h2>
+      <div class="projects">
+        <article>
+          <p class="language">Metal / C++</p>
+          <h3><a href="https://github.com/Isaac7777-cpu/learning-metal-cpp-game-engine">Learning Metal and C++</a></h3>
+          <p>Exploring graphics programming through a game engine project.</p>
+        </article>
+        <article>
+          <p class="language">Zig</p>
+          <h3><a href="https://github.com/Isaac7777-cpu/zig-asteroids">Zig Asteroids</a></h3>
+          <p>A game project for learning Zig and practising systems programming.</p>
+        </article>
+        <article>
+          <p class="language">Rust</p>
+          <h3><a href="https://github.com/Isaac7777-cpu/zero-to-prod-rust">Zero to Production in Rust</a></h3>
+          <p>Working through a Rust backend project to learn how web services are put together.</p>
+        </article>
+        <article>
+          <p class="language">Neovim</p>
+          <h3><a href="https://github.com/Isaac7777-cpu/nvim-config">Neovim configuration</a></h3>
+          <p>My editor setup and an ongoing project for refining how I work in the terminal.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">About me</h2>
+        <p>I’m currently applying machine learning and statistical modelling to real datasets, learning graphics and systems programming, and refining my editor and terminal setup.</p>
+      </div>
+      <div>
+        <h2 id="tools-title">Languages and tools</h2>
+        <ul class="tools" aria-labelledby="tools-title">
+          <li>Python</li><li>R</li><li>C++</li><li>Rust</li><li>Zig</li>
+          <li>TypeScript</li><li>Vue.js</li><li>Django</li><li>Git</li><li>Neovim</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap bar">
+    <p>Isaac · Sydney time</p>
+    <a href="https://github.com/Isaac7777-cpu?tab=repositories">All GitHub repositories</a>
+  </footer>
+</body>
+</html>
